@@ -955,5 +955,19 @@
     "home": 20
    }
   }
+ },
+ "13": {
+  "week": 13,
+  "final": false,
+  "mnfTotal": null,
+  "winners": {
+   "401873096": "AWAY"
+  },
+  "scores": {
+   "401873096": {
+    "away": 17,
+    "home": 10
+   }
+  }
  }
 }
