@@ -1213,12 +1213,17 @@
   "final": false,
   "mnfTotal": null,
   "winners": {
-   "401873140": "AWAY"
+   "401873140": "AWAY",
+   "401873141": "HOME"
   },
   "scores": {
    "401873140": {
     "away": 17,
     "home": 13
+   },
+   "401873141": {
+    "away": 19,
+    "home": 21
    }
   }
  }
